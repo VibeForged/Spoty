@@ -47,4 +47,4 @@ if (-not $lavalink_ready) {
 }
 
 Write-Host "Starting Bot..."
-.\.venv\Scripts\python.exe bot.py
+py bot.py
